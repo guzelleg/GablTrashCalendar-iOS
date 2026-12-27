@@ -1,0 +1,367 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E3C42926F4350FD51D810B14 /* GablModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8769F01B18CD4755F0BDB826 /* GablModels.swift */; };
+		1FA91B7BDA71F5FF6FAA6078 /* UserModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D78AEECD01BB4A11A8C4AEB /* UserModels.swift */; };
+		1A2F8126955874D7C8A57DBE /* DateKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C5773265682261319C00FB5 /* DateKey.swift */; };
+		D3B171A9DD9C4A70B43C261F /* AddressSearchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E3DBB1B9D2F226186F6E8F /* AddressSearchEngine.swift */; };
+		3A499DE677EA1CFEC01703C9 /* ScheduleResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2F08F976619D31D393EE14 /* ScheduleResolver.swift */; };
+		2FB091D493FB7BBDEE145290 /* ReminderCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AE0BAF463E1AF559424DAC8 /* ReminderCalculator.swift */; };
+		502F58C97A05C8DFAB3D9443 /* AppStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C7D81366F4765581909DC32 /* AppStrings.swift */; };
+		3AFA9C9FDA91133E8C076798 /* GablRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C25C0469A3175F97AEA141E /* GablRepository.swift */; };
+		61A89C44863D6B393D16AC1E /* UserPreferencesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C204C9F6A4F4FD461AF3651F /* UserPreferencesStore.swift */; };
+		817DFB3E87E93CD0A8316293 /* ReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4260739F3BF2AAC039205C66 /* ReminderScheduler.swift */; };
+		D457B072EB1A5869DE13D04B /* GablTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4CF5CE0698C8BB4571E912B /* GablTheme.swift */; };
+		BCA545307528650AEC8E468E /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47BE105A5BD8DA5C8C34022D /* SplashView.swift */; };
+		B53DAEF94D96C37F846F68BA /* AddressLookupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50619D7D896FD5C2B3F3F5F1 /* AddressLookupView.swift */; };
+		85F1E7BFE85C4B1199654005 /* WasteSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AE2E9B8547BD14425385001 /* WasteSetupView.swift */; };
+		FA1CC9311AFB93608FEF486B /* MonthCalendarCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAFAF916DA9F20DC0A9CC20 /* MonthCalendarCard.swift */; };
+		67C820E680687BCA4D150097 /* DateDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D9C0EF09F39231F4225DB0C /* DateDetailSheet.swift */; };
+		4625754E8C8B121F09B24723 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB37C489E9B27170AFB97434 /* CalendarView.swift */; };
+		3910B7AD99060ED672E32863 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB31782115A359E6712B605A /* SettingsView.swift */; };
+		C4EEAF87E283107E0CD9C091 /* GablViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E93875BFC464F5DA3B2D8DD1 /* GablViewModel.swift */; };
+		C8D8D5350DBB5882CDB7E380 /* GablCalendarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8F4ADB840ECC4FAB6906704 /* GablCalendarApp.swift */; };
+		D3307BA33B2F27BA1274B717 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6A10E84D5638E625C68C62DF /* Assets.xcassets */; };
+		E8A5F3ED94941D580B3981B9 /* gabl-calendars.json in Resources */ = {isa = PBXBuildFile; fileRef = 5C3FB7535C871A729CFE8D93 /* gabl-calendars.json */; };
+		A71C0DE0A71C0DE0A71C0D01 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A71C0DE0A71C0DE0A71C0D02 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8769F01B18CD4755F0BDB826 /* GablModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GablModels.swift; sourceTree = "<group>"; };
+		7D78AEECD01BB4A11A8C4AEB /* UserModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserModels.swift; sourceTree = "<group>"; };
+		4C5773265682261319C00FB5 /* DateKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateKey.swift; sourceTree = "<group>"; };
+		F1E3DBB1B9D2F226186F6E8F /* AddressSearchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressSearchEngine.swift; sourceTree = "<group>"; };
+		FF2F08F976619D31D393EE14 /* ScheduleResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleResolver.swift; sourceTree = "<group>"; };
+		8AE0BAF463E1AF559424DAC8 /* ReminderCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCalculator.swift; sourceTree = "<group>"; };
+		0C7D81366F4765581909DC32 /* AppStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStrings.swift; sourceTree = "<group>"; };
+		1C25C0469A3175F97AEA141E /* GablRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GablRepository.swift; sourceTree = "<group>"; };
+		C204C9F6A4F4FD461AF3651F /* UserPreferencesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPreferencesStore.swift; sourceTree = "<group>"; };
+		4260739F3BF2AAC039205C66 /* ReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderScheduler.swift; sourceTree = "<group>"; };
+		F4CF5CE0698C8BB4571E912B /* GablTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GablTheme.swift; sourceTree = "<group>"; };
+		47BE105A5BD8DA5C8C34022D /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		50619D7D896FD5C2B3F3F5F1 /* AddressLookupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressLookupView.swift; sourceTree = "<group>"; };
+		9AE2E9B8547BD14425385001 /* WasteSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WasteSetupView.swift; sourceTree = "<group>"; };
+		3AAFAF916DA9F20DC0A9CC20 /* MonthCalendarCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthCalendarCard.swift; sourceTree = "<group>"; };
+		6D9C0EF09F39231F4225DB0C /* DateDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateDetailSheet.swift; sourceTree = "<group>"; };
+		EB37C489E9B27170AFB97434 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		AB31782115A359E6712B605A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E93875BFC464F5DA3B2D8DD1 /* GablViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GablViewModel.swift; sourceTree = "<group>"; };
+		E8F4ADB840ECC4FAB6906704 /* GablCalendarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GablCalendarApp.swift; sourceTree = "<group>"; };
+		6A10E84D5638E625C68C62DF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5C3FB7535C871A729CFE8D93 /* gabl-calendars.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "gabl-calendars.json"; sourceTree = "<group>"; };
+		5AFDE9963627BB421DD81BB7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E9460ED35A103F0AA3E07D84 /* GablCalendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GablCalendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A71C0DE0A71C0DE0A71C0D02 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F450FEFEB7F1259972D203EA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		716C670ADD6943D7FA0FA535 = {
+			isa = PBXGroup;
+			children = (
+				153FFACF251CCC515E489F09 /* GablCalendar */,
+				9B01B89117B93D4852BD8785 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9B01B89117B93D4852BD8785 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E9460ED35A103F0AA3E07D84 /* GablCalendar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		153FFACF251CCC515E489F09 /* GablCalendar */ = {
+			isa = PBXGroup;
+			children = (
+				E6624738745159AD516BC57D /* Models */,
+				B80546BA00C712DD1C292FEB /* Domain */,
+				ECD951B16169CA8D7B2EC008 /* Services */,
+				EFC98B91F0C9F312EAC7E3FF /* Views */,
+				55F208C4CA8757AA6DA29BAF /* Resources */,
+				6A10E84D5638E625C68C62DF /* Assets.xcassets */,
+				5AFDE9963627BB421DD81BB7 /* Info.plist */,
+				A71C0DE0A71C0DE0A71C0D02 /* PrivacyInfo.xcprivacy */,
+			);
+			path = GablCalendar;
+			sourceTree = "<group>";
+		};
+		55F208C4CA8757AA6DA29BAF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5C3FB7535C871A729CFE8D93 /* gabl-calendars.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E6624738745159AD516BC57D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8769F01B18CD4755F0BDB826 /* GablModels.swift */,
+				7D78AEECD01BB4A11A8C4AEB /* UserModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B80546BA00C712DD1C292FEB /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				4C5773265682261319C00FB5 /* DateKey.swift */,
+				F1E3DBB1B9D2F226186F6E8F /* AddressSearchEngine.swift */,
+				FF2F08F976619D31D393EE14 /* ScheduleResolver.swift */,
+				8AE0BAF463E1AF559424DAC8 /* ReminderCalculator.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		ECD951B16169CA8D7B2EC008 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0C7D81366F4765581909DC32 /* AppStrings.swift */,
+				1C25C0469A3175F97AEA141E /* GablRepository.swift */,
+				C204C9F6A4F4FD461AF3651F /* UserPreferencesStore.swift */,
+				4260739F3BF2AAC039205C66 /* ReminderScheduler.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		EFC98B91F0C9F312EAC7E3FF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F4CF5CE0698C8BB4571E912B /* GablTheme.swift */,
+				47BE105A5BD8DA5C8C34022D /* SplashView.swift */,
+				50619D7D896FD5C2B3F3F5F1 /* AddressLookupView.swift */,
+				9AE2E9B8547BD14425385001 /* WasteSetupView.swift */,
+				3AAFAF916DA9F20DC0A9CC20 /* MonthCalendarCard.swift */,
+				6D9C0EF09F39231F4225DB0C /* DateDetailSheet.swift */,
+				EB37C489E9B27170AFB97434 /* CalendarView.swift */,
+				AB31782115A359E6712B605A /* SettingsView.swift */,
+				E93875BFC464F5DA3B2D8DD1 /* GablViewModel.swift */,
+				E8F4ADB840ECC4FAB6906704 /* GablCalendarApp.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3CFD3BADC9D3D96EA9755A23 /* GablCalendar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 397F0934EED278A850345320 /* Build configuration list for PBXNativeTarget "GablCalendar" */;
+			buildPhases = (
+				178D6DA4E64906DF4B6D0280 /* Sources */,
+				F450FEFEB7F1259972D203EA /* Frameworks */,
+				D5A0A871E2BD4006F4593289 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GablCalendar;
+			productName = GablCalendar;
+			productReference = E9460ED35A103F0AA3E07D84 /* GablCalendar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8ED18F4BCB8FAB3D20FE954C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 8C049F58DAECFF4AF6ED369B /* Build configuration list for PBXProject "GablCalendar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = de;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				de,
+				en,
+				sk,
+				hu,
+				Base,
+			);
+			mainGroup = 716C670ADD6943D7FA0FA535;
+			productRefGroup = 9B01B89117B93D4852BD8785 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3CFD3BADC9D3D96EA9755A23 /* GablCalendar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D5A0A871E2BD4006F4593289 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3307BA33B2F27BA1274B717 /* Assets.xcassets in Resources */,
+				E8A5F3ED94941D580B3981B9 /* gabl-calendars.json in Resources */,
+				A71C0DE0A71C0DE0A71C0D01 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		178D6DA4E64906DF4B6D0280 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3C42926F4350FD51D810B14 /* GablModels.swift in Sources */,
+				1FA91B7BDA71F5FF6FAA6078 /* UserModels.swift in Sources */,
+				1A2F8126955874D7C8A57DBE /* DateKey.swift in Sources */,
+				D3B171A9DD9C4A70B43C261F /* AddressSearchEngine.swift in Sources */,
+				3A499DE677EA1CFEC01703C9 /* ScheduleResolver.swift in Sources */,
+				2FB091D493FB7BBDEE145290 /* ReminderCalculator.swift in Sources */,
+				502F58C97A05C8DFAB3D9443 /* AppStrings.swift in Sources */,
+				3AFA9C9FDA91133E8C076798 /* GablRepository.swift in Sources */,
+				61A89C44863D6B393D16AC1E /* UserPreferencesStore.swift in Sources */,
+				817DFB3E87E93CD0A8316293 /* ReminderScheduler.swift in Sources */,
+				D457B072EB1A5869DE13D04B /* GablTheme.swift in Sources */,
+				BCA545307528650AEC8E468E /* SplashView.swift in Sources */,
+				B53DAEF94D96C37F846F68BA /* AddressLookupView.swift in Sources */,
+				85F1E7BFE85C4B1199654005 /* WasteSetupView.swift in Sources */,
+				FA1CC9311AFB93608FEF486B /* MonthCalendarCard.swift in Sources */,
+				67C820E680687BCA4D150097 /* DateDetailSheet.swift in Sources */,
+				4625754E8C8B121F09B24723 /* CalendarView.swift in Sources */,
+				3910B7AD99060ED672E32863 /* SettingsView.swift in Sources */,
+				C4EEAF87E283107E0CD9C091 /* GablViewModel.swift in Sources */,
+				C8D8D5350DBB5882CDB7E380 /* GablCalendarApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		84124F53705C48141A0CAC9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		76CE6203D08C3DF45A730363 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0872131B21B448438623AD20 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GablCalendar/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guzelgimadieva.trash;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F17F1CC447F7AA038C449D14 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GablCalendar/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guzelgimadieva.trash;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8C049F58DAECFF4AF6ED369B /* Build configuration list for PBXProject "GablCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84124F53705C48141A0CAC9E /* Debug */,
+				76CE6203D08C3DF45A730363 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		397F0934EED278A850345320 /* Build configuration list for PBXNativeTarget "GablCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0872131B21B448438623AD20 /* Debug */,
+				F17F1CC447F7AA038C449D14 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8ED18F4BCB8FAB3D20FE954C /* Project object */;
+}
