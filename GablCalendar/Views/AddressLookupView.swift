@@ -66,6 +66,12 @@ struct AddressLookupView: View {
                     .font(.system(size: 14))
                     .foregroundStyle(palette.onSurfaceVariant)
 
+                Spacer().frame(height: 6)
+
+                Text(strings.unofficialShort)
+                    .font(.system(size: 12, weight: .medium))
+                    .foregroundStyle(palette.onSurfaceVariant)
+
                 Spacer().frame(height: 18)
 
                 // Search input

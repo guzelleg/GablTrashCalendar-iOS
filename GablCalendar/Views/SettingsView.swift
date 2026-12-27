@@ -549,6 +549,13 @@ struct SettingsView: View {
         VStack(alignment: .leading, spacing: 8) {
             sectionHeader(strings.settingsMoreInfoHeader, palette: palette)
 
+            Text(strings.unofficialNotice)
+                .font(.system(size: 14))
+                .foregroundStyle(palette.onSurfaceVariant)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 4)
+                .padding(.bottom, 4)
+
             Button {
                 if let url = URL(string: "https://www.gabl.gv.at") {
                     UIApplication.shared.open(url)

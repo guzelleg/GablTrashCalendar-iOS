@@ -23,10 +23,10 @@ public struct AppStrings: Sendable {
     // MARK: - App & District
     public var appName: String {
         switch langCode {
-        case "en": return "GABL Waste Collection Calendar"
-        case "sk": return "Kalendár odvozu odpadu GABL"
-        case "hu": return "GABL hulladékszállítási naptár"
-        default: return "GABL Müllabfuhrkalender"
+        case "en": return "Waste Calendar Bruck an der Leitha"
+        case "sk": return "Kalendár odpadu Bruck an der Leitha"
+        case "hu": return "Hulladéknaptár Bruck an der Leitha"
+        default: return "Müllkalender Bruck an der Leitha"
         }
     }
 
@@ -48,6 +48,15 @@ public struct AppStrings: Sendable {
         case "sk": return "Nájdite svoju ulicu alebo obec pre zobrazenie kalendára odvozu odpadu"
         case "hu": return "Keresse meg utcáját vagy települését a hulladéknaptár megtekintéséhez"
         default: return "Finden Sie Ihre Straße oder Gemeinde für Ihren Abfuhrkalender"
+        }
+    }
+
+    public var unofficialShort: String {
+        switch langCode {
+        case "en": return "Unofficial app, not affiliated with GABL"
+        case "sk": return "Neoficiálna aplikácia, nie je prepojená s GABL"
+        case "hu": return "Nem hivatalos alkalmazás, nem áll kapcsolatban a GABL-lal"
+        default: return "Inoffizielle App, nicht mit dem GABL verbunden"
         }
     }
 
@@ -640,6 +649,15 @@ public struct AppStrings: Sendable {
         case "sk": return "Ďalšie informácie"
         case "hu": return "További információk"
         default: return "Weitere Informationen"
+        }
+    }
+
+    public var unofficialNotice: String {
+        switch langCode {
+        case "en": return "This is an unofficial app. It is not affiliated with or endorsed by GABL. The dates come from the calendars published by GABL. If in doubt, the information at www.gabl.gv.at applies."
+        case "sk": return "Toto je neoficiálna aplikácia. Nie je prepojená s GABL ani ním podporovaná. Termíny pochádzajú z kalendárov, ktoré zverejnil GABL. V prípade pochybností platia informácie na www.gabl.gv.at."
+        case "hu": return "Ez egy nem hivatalos alkalmazás. Nem áll kapcsolatban a GABL-lal, és a GABL nem támogatja. Az időpontok a GABL által közzétett naptárakból származnak. Kétség esetén a www.gabl.gv.at oldalon található adatok érvényesek."
+        default: return "Dies ist eine inoffizielle App. Sie steht in keiner Verbindung zum GABL und wird nicht von ihm unterstützt. Die Termine stammen aus den vom GABL veröffentlichten Kalendern. Im Zweifel gelten die Angaben auf www.gabl.gv.at."
         }
     }
 

@@ -28,7 +28,7 @@ struct SplashView: View {
 
                 Spacer().frame(height: 6)
 
-                Text(strings.regionBruck)
+                Text(strings.unofficialShort)
                     .font(.system(size: 14))
                     .foregroundStyle(palette.onSurfaceVariant)
                     .multilineTextAlignment(.center)
